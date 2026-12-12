@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "BOGA",
+    "slug": "boga",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.boga.messenger"
+    }
+  }
+}
