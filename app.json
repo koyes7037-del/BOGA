@@ -5,6 +5,11 @@
     "version": "1.0.0",
     "android": {
       "package": "com.boga.messenger"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "89c54b67-2a87-48c1-8809-275f5acf8975"
+      }
     }
   }
 }
